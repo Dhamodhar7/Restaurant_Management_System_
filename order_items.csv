@@ -1,0 +1,4 @@
+order_id,date,customer,phone,food_id,food_name,quantity,unit_price,line_total
+ORD-20261127100229-60745,2026-11-27 10:02:29,Demo Customer,9876543210,2,Veg Biryani,1,130.00,130.00
+ORD-20261127100229-60745,2026-11-27 10:02:29,Demo Customer,9876543210,5,Cold Coffee,2,80.00,160.00
+ORD-20261127100504-3BDF4,2026-11-27 10:05:04,dhamu,0987654321,4,Paneer Pizza,4,220.00,880.00

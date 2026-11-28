@@ -1,0 +1,7 @@
+order_id,date,customer,phone,subtotal,tax,grand_total,payment_method,receipt_file
+ORD-20261127100229-60745,2026-11-27 10:02:29,Demo Customer,9876543210,290.00,14.50,304.50,UPI,ORD-20261127100229-60745.txt
+ORD-20261127100504-3BDF4,2026-11-27 10:05:04,dhamu,0987654321,880.00,44.00,924.00,Cash,ORD-20261127100504-3BDF4.txt
+ORD20261127122841276079,2026-11-27,dhamu,0987654321,720.00,36.00,756.00,Cash,receipts\ORD20261127122841276079.txt
+ORD20261127154006733163,2026-11-27,gani,0987654332,840.00,42.00,882.00,Card,receipts\ORD20261127154006733163.txt
+ORD20261127155843974639,2026-11-27,dhamu,9087654321,1240.00,62.00,1302.00,UPI,receipts\ORD20261127155843974639.txt
+ORD20261127165904E4B618,2026-11-27,dhamu,0987654321,1960.00,96.04,2016.84,UPI,receipts\ORD20261127165904E4B618.txt,39.20,48.02,48.02,Pending - not electronically verified,"[{""item_id"": 1, ""name"": ""Chicken Biryani"", ""price"": 180, ""quantity"": 5}, {""item_id"": 16, ""name"": ""Mutton Curry"", ""price"": 200, ""quantity"": 2}, {""item_id"": 10, ""name"": ""Cool Drink"", ""price"": 30, ""quantity"": 2}, {""item_id"": 8, ""name"": ""Chicken 65"", ""price"": 200, ""quantity"": 3}]"
